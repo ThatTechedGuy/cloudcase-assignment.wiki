@@ -7,6 +7,7 @@ The new staff member onboarding form should contain the following information:
    - Gender
    - Nationality
    - Contact Details (Phone, Email, Address)
+   - Emergency contact details
 
 2. Employment Details:
    - Job Title/Position
